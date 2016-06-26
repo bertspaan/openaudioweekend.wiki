@@ -1,4 +1,4 @@
-# StoryNode
+# Storynode
 
 ## The Idea
 Often, cultural heritage collections have a strong connection to place. Place can give meaning or character to a collection. When working with oral histories, this connection can be especially strong.
